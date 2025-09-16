@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+h1{
+    text-align: center;
+    font: size 25px;
+    color: black;
+    text-shadow: 2px 5px rgba(0, 0, 0, 0.5);
+    transition: trasform 0.5s ease-in-out, color 0.5s ease-in-out;
+}
+h1:hover{
+    color: #facc16;
+    transform: scale(1.05);
+}
+body{
+    background-color: white;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+nav{
+    text-align: center;
+    margin-bottom: 20px;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.5s ease-in-out, transform 0.5 ease-in-out;
+}
+nav a:hover{
+    color: #2563eb;
+    transform: scale(1.1);
+}
+/* Sectirn & Text */
+section{
+    text-align: center;
+    padding: 18px;
+}
+p{
+    font-size: 20px;
+    margin: 15px auto;
+    max-width: 700px;
+    text-align: justify;
+    color: #444;
+    line-height: 1,9;
+    transition: transform 0.5s ease-in-out, color 0.5s ease-in-out;
+    border: 5px solid black;
+    border-radius: 6px;
+}
+p:hover{
+    color: #222;
+    transform:translateX(5px)
+}
+.highlight{
+    color: white;
+    font-weight: bold;
+    background-color: black;
+    padding: 3px 6px;
+    border:1px solid black;
+    border-radius: 6px;
+}
+img{
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+    max-width: 90%;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.5s ease-in-out;
+}
+img:hover{
+    transform:scale(1.05);
+}
+table{
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 80%;
+    max-width: 700px;
+    text-align: center;
+    font-size: 16px;
+    background-color: black;
+    color: white;
+    box-shadow: 0px 2px 10px rgba(255, 255, 255);
+    border-radius: 10px;
+}
+th,td{
+    padding: 12px 20px;
+    border-bottom: 1px solid #ddd;
+}
+th{
+    background-color: #facc15;
+    color: #92400e;
+    font-weight: bold;
+}
+tr:hover{
+    background-color: #fde68a;
+}
+footer{
+    text-align: center;
+}
+footer:hover{
+    background-color: #fcd34d;
+}
